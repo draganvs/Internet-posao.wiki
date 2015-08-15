@@ -1,0 +1,1 @@
+Vi sigurno znate kako da rešite sve vaše probleme, a ja vam ovde samo prikazujem posao koji je meni doneo odličnu zaradu. Kada sam ja uspeo, možete i Vi.
